@@ -1,0 +1,8 @@
+{
+  "network": "Robinhood Chain Testnet",
+  "chainId": 46630,
+  "erc20Factory": "0x76c1759d4B9C75858F46c97D3C68410200d480dB",
+  "erc721Factory": "0x31b430Ed0103A0E2D6B5A45dC4cEAaBff3ff51E2",
+  "deployedAt": "",
+  "deployer": ""
+}
